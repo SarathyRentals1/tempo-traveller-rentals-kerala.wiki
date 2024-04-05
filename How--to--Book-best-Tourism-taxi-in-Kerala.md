@@ -1,4 +1,5 @@
 '' When planning your tour to Kerala, it is advisable to book your[Kerala  taxi](https://www.sarathyrentals.com/) and hotels well in advance. Kerala tourism relies heavily on taxi services and tempo travelers, and booking ahead ensures not only lower taxi charges but also better service quality. If you wait to book upon arrival in Kerala, you may encounter higher costs and a diminished level of service." Before booking your Tourism Car or Tempo Traveller, please specify the number of adults and children accompanying you. It's crucial to ensure compliance with taxi permit regulations, which may limit the number of passengers allowed in the vehicle.
+[best tourism itinerary](https://www.sarathyrentals.com/itinerary)
 
 - Sedan [kerala taxi](https://www.sarathyrentals.com/): Only for 4 passengers, including children.
 - Ertiga Kerala Taxi: Can accommodate up to 5 passengers, but it's best for 4 adults and 2 children.
